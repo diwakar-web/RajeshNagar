@@ -1,428 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RKN- Chai Par Charcha</title>
-    <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>चाय पर चर्चा — Rajesh Kumar Nagar | LIC of India</title>
+  <link rel="icon" type="image/webp" href="assets/images/brand/favicon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Arizonia&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/f7d7639bf7.js" crossorigin="anonymous"></script>
-
-
-
-<style>
-    .writing{
-        margin:35px;
-        border:3px double black;
-        border-radius: 20px;
-        padding:8px
-    }
-    .writing h1{
-        font-size: 30px;
-    }
-    .writing p{
-        font-size: 20px;
-    }
-
-    .div1{
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-around;
-        position: relative;
-        top:30px
-        
-    }
-
-    .div1 img{
-        width: 250px;
-        height: 200px;
-        border-radius: 20px;
-        border:5px double black;
-        margin:10px
-    }
-    .div1 img:hover{
-        border:5px solid rgb(0,0,0);
-        border-radius: 20px;
-
-    }
-    .div1{
-        margin:35px;
-        margin-top: 0px;
-        border:4px solid black;
-        border-radius: 20px;
-        padding:15px;
-        background-color: white;
-        position: relative;
-        top:55px;
-    }
-    .div2 img:hover{
-        border:5px solid rgb(0,0,0);
-        border-radius: 20px;
-
-    }
-    .div2{
-        margin:35px;
-        margin-top: 0px;
-        border:4px solid black;
-        border-radius: 20px;
-        padding:15px;
-        background-color: white;
-        position: relative;
-        top:55px;
-    }
-    .div2{
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-around;
-        position: relative;
-        top:30px
-        
-    }
-
-    .div2 img{
-        width: 250px;
-        height: 200px;
-        border-radius: 20px;
-        border:5px double black;
-        margin:10px
-    }
-
-     /* Responsive styles */
-@media (max-width: 1200px) {
-    .div4 img {
-        width: 600px;
-        height: 250px;
-    }
-
-    .writing h1 {
-        font-size: 26px;
-    }
-
-    .writing p {
-        font-size: 18px;
-    }
-}
-
-@media (max-width: 992px) {
-    .div1 img, .div2 img {
-        width: 200px;
-        height: 160px;
-    }
-
-    .div4 img {
-        width: 500px;
-        height: 200px;
-    }
-
-    .writing h1 {
-        font-size: 22px;
-    }
-
-    .writing p {
-        font-size: 16px;
-    }
-}
-
-@media (max-width: 768px) {
-    .div1 img, .div2 img {
-        width: 150px;
-        height: 120px;
-    }
-
-    .div4 img {
-        width: 400px;
-        height: 160px;
-    }
-
-    .writing h1 {
-        font-size: 20px;
-    }
-
-    .writing p {
-        font-size: 14px;
-    }
-
-    .div1, .div2, .div4 {
-        margin: 20px;
-        padding: 10px;
-    }
-}
-
-@media (max-width: 600px) {
-    .div1 img, .div2 img {
-        width: 120px;
-        height: 100px;
-    }
-
-    .div4 img {
-        width: 300px;
-        height: 120px;
-    }
-
-    .writing h1 {
-        font-size: 18px;
-    }
-
-    .writing p {
-        font-size: 12px;
-    }
-
-    .div1, .div2, .div4 {
-        margin: 15px;
-        padding: 8px;
-    }
-}
-
-@media (max-width: 475px) {
-    .div1{
-
-        height: 650px;
-        overflow: auto;
-
-    }
-
-    .div2{
-        height: 300px;
-        overflow: auto;
-
-    }
-}
-
-@media (max-width: 1025px) {
-    .div1{
-
-        height: 650px;
-        overflow: auto;
-
-    }
-
-    .div2{
-        height: 300px;
-        overflow: auto;
-
-    }
-}
-
-
-</style>
-
-
 <body>
-    <section>
-        <header>
-            <nav>
-                <ul class='nav-bar'>
-                    <li class='logo'><a href='index.html'><img src="divu.png"/></a></li>
-                    <input type='checkbox' id='check' />
-                    <span class="menu">
-                        <li><a href="index.html" target="_self">Home</a></li>
-                        <li><a href="gallery.html" target="_self"> Gallery</a></li>
-                        <li><a href="activity.html" target="_self">Activities</a></li>
-                        <li><a href="accolades.html" target="_self">Accolades</a></li>
-                        <li><a href="writing.html" target="_self">Writings</a></li>
-                        <li><a href="cpc.html" target="_self" style="font-family: Tiro Devanagari Hindi;">चाय पर चर्चा</a></li>
-                        <li><a href="kc.html" target="_self">Knowledge Center</a></li>
+  <div class="top-ribbon">
+    <div class="container">
+      <div class="top-ribbon-left">
+        <span class="lic-pill">LIC of India</span>
+        <span>Manager (Sales) &bull; Srinagar Division &bull; Jammu, J&amp;K</span>
+      </div>
+      <div class="top-ribbon-right">
+        <a href="mailto:rk.naagar@gmail.com">rk.naagar@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rajesh-kumar-nagar-5b97b717" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
 
-                        <label for="check" class="close-menu"><i class="fa-solid fa-xmark"></i></label>
-                    </span>
-                    <label for="check" class="open-menu"><i class="fa-solid fa-bars"></i></label>
-                </ul>
-            </nav>
-            </header>
-        <div class="writing">
-            <h1><i class="fa-solid fa-mug-hot"></i><b style="font-family: Tiro Devanagari Hindi , sans-serif;"> चाय पर चर्चा:</b> A Unique Connection </h1>
-            <p>"Chai Par Charcha" holds different meanings for everyone. For me, it's a way to connect with my Field Force. Every Saturday and Sunday morning, I visit their homes to personally recognize and reward achievers. These visits allow us to discuss their visions and ideas for LIC's growth, fostering innovation and strengthening our team bond.
-                Through "Chai Par Charcha," I celebrate our successes and align our goals, making it a cherished tradition that enhances our work culture.
-                Below are some moments captured during our "Chai Par Charcha" sessions, showcasing our commitment to building a strong, collaborative team.
-            </p>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/brand/rkn-emblem.webp" alt="RKN Emblem" />
+        <span class="brand-text">
+          <span class="brand-name">Rajesh Kumar Nagar</span>
+          <span class="brand-sub">LIC of India &bull; Leadership Portfolio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <button class="nav-close" id="navClose" type="button" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="activity.html">Activities</a></li>
+        <li><a href="accolades.html">Accolades</a></li>
+        <li><a href="writing.html">Writings</a></li>
+        <li><a href="cpc.html" class="hindi active">चाय पर चर्चा</a></li>
+        <li><a href="kc.html">Knowledge Center</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span class="hindi">चाय पर चर्चा</span></div>
+        <h1><span class="hindi">चाय पर चर्चा</span>: A Unique Connection</h1>
+        <p>Every Saturday and Sunday morning, visiting the homes of our LIC Field Force to personally recognize achievers, celebrate successes, and share visions for LIC's growth over a cup of tea.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="media-toolbar">
+          <span class="media-count" id="mediaCount">Loading moments...</span>
         </div>
 
-        <div class="div2">
-            <img src="cpc2.jpg" alt="">
-            <img src="cpc3.jpg" alt="">
-            <img src="cpc4.jpg" alt="">
-            <img src="cpc5.jpg" alt="">
-            <img src="cpc6.jpg" alt="">
+        <div id="mediaGrid" class="media-grid" data-category="cpc" data-label="Chai Par Charcha" data-batch="24"></div>
 
+        <div class="media-actions">
+          <button id="loadMoreBtn" type="button" class="btn btn-navy">Load More</button>
+          <button id="showAllBtn" type="button" class="btn btn-outline-navy">Show All</button>
         </div>
-        
+      </div>
     </section>
-    
-    <section>
-        <div class="div1">
-            <img src="cpc7.jpg" alt="">
-            <img src="cpc8.jpg" alt="">
-            <img src="cpc9.jpg" alt="">
-            <img src="cpc10.jpg" alt="">
-            <img src="cpc11.jpg" alt="">
-            <img src="cpc12.jpg" alt="">
-            <img src="cpc13.jpg" alt="">
-            <img src="cpc14.jpg" alt="">
-            <img src="cpc15.jpg" alt="">
-            <img src="cpc16.jpg" alt="">
-            <img src="cpc17.jpg" alt="">
-            <img src="cpc18.jpg" alt="">
-            <img src="cpc19.jpg" alt="">
-            <img src="cpc20.jpg" alt="">
-            <img src="cpc21.jpg" alt="">
-            </div>
+  </main>
 
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="cpc22.jpg" alt="">
-            <img src="cpc23.jpg" alt="">
-            <img src="cpc24.jpg" alt="">
-            <img src="cpc25.jpg" alt="">
-            <img src="cpc26.jpg" alt="">
-            <img src="cpc27.jpg" alt="">
-            <img src="cpc28.jpg" alt="">
-            <img src="cpc29.jpg" alt="">
-            <img src="cpc30.jpg" alt="">
-            <img src="cpc31.jpg" alt="">
-            <img src="cpc32.jpg" alt="">
-            <img src="cpc33.jpg" alt="">
-            <img src="cpc34.jpg" alt="">
-            <img src="cpc35.jpg" alt="">
-            <img src="cpc36.jpg" alt="">
-            </div>
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox-btn lightbox-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
+    <button class="lightbox-btn lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous">&#8249;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+    <button class="lightbox-btn lightbox-next" id="lightboxNext" type="button" aria-label="Next">&#8250;</button>
+  </div>
 
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="cpc37.jpg" alt="">
-            <img src="cpc38.jpg" alt="">
-            <img src="cpc39.jpg" alt="">
-            <img src="cpc40.jpg" alt="">
-            <img src="cpc41.jpg" alt="">
-            <img src="cpc42.jpg" alt="">
-            <img src="cpc43.jpg" alt="">
-            <img src="cpc44.jpg" alt="">
-            <img src="cpc45.jpg" alt="">
-            <img src="cpc46.jpg" alt="">
-            <img src="cpc47.jpg" alt="">
-            <img src="cpc48.jpg" alt="">
-            <img src="cpc49.jpg" alt="">
-            <img src="cpc50.jpg" alt="">
-            <img src="cpc51.jpg" alt="">
-            </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2024&ndash;2026 Rajesh Kumar Nagar &bull; LIC of India Portfolio</span>
+        <span>Email: rk.naagar@gmail.com</span>
+      </div>
+    </div>
+  </footer>
 
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="cpc52.jpg" alt="">
-            <img src="cpc53.jpg" alt="">
-            <img src="cpc54.jpg" alt="">
-            <img src="cpc55.jpg" alt="">
-            <img src="cpc56.jpg" alt="">
-            <img src="cpc57.jpg" alt="">
-            <img src="cpc58.jpg" alt="">
-            <img src="cpc59.jpg" alt="">
-            <img src="cpc60.jpg" alt="">
-            <img src="cpc61.jpg" alt="">
-            <img src="cpc62.jpg" alt="">
-            <img src="cpc63.jpg" alt="">
-            <img src="cpc64.jpg" alt="">
-            <img src="cpc65.jpg" alt="">
-            <img src="cpc66.jpg" alt="">
-            </div>
-
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="cpc67.jpg" alt="">
-            <img src="cpc68.jpg" alt="">
-            <img src="cpc69.jpg" alt="">
-            <img src="cpc70.jpg" alt="">
-            <img src="cpc71.jpg" alt="">
-            <img src="cpc72.jpg" alt="">
-            <img src="cpc73.jpg" alt="">
-            <img src="cpc74.jpg" alt="">
-            <img src="cpc75.jpg" alt="">
-            <img src="cpc76.jpg" alt="">
-            <img src="cpc77.jpg" alt="">
-            <img src="cpc78.jpg" alt="">
-            <img src="cpc79.jpg" alt="">
-            <img src="cpc80.jpg" alt="">
-            <img src="cpc81.jpg" alt="">
-            </div>
-
-           
-        
-    </section>
-
-    <section>
-        <div class="div1">
-            <img src="cpc82.jpg" alt="">
-            <img src="cpc83.jpg" alt="">
-            <img src="cpc84.jpg" alt="">
-            <img src="cpc85.jpg" alt="">
-            <img src="cpc86.jpg" alt="">
-            <img src="cpc87.jpg" alt="">
-            <img src="cpc88.jpg" alt="">
-            <img src="cpc89.jpg" alt="">
-            <img src="cpc90.jpg" alt="">
-            <img src="cpc91.jpg" alt="">
-            <img src="cpc92.jpg" alt="">
-            <img src="cpc93.jpg" alt="">
-            <img src="cpc94.jpg" alt="">
-            <img src="cpc95.jpg" alt="">
-            <img src="cpc96.jpg" alt="">
-
-            </div>
-
-           
-        
-    </section>
-
-    <section>
-        <div class="div1">
-            <img src="cpc97.jpg" alt="">
-            <img src="cpc98.jpg" alt="">
-            <img src="cpc99.jpg" alt="">
-            <img src="cpc100.jpg" alt="">
-            <img src="cpc101.jpg" alt="">
-            <img src="cpc102.jpg" alt="">
-            <img src="cpc103.jpg" alt="">
-            <img src="cpc104.jpg" alt="">
-            <img src="cpc105.jpg" alt="">
-            <img src="cpc106.jpg" alt="">
-            <img src="cpc107.jpg" alt="">
-            <img src="cpc108.jpg" alt="">
-            <img src="cpc109.jpg" alt="">
-            <img src="cpc110.jpg" alt="">
-            <img src="cpc111.jpg" alt="">
-            </div>
-
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="cpc111.jpg" alt="">
-            <img src="cpc112.jpg" alt="">
-            <img src="cpc1.jpg" alt="">
-
-            <img src="More-Coming-Soon.png">
-            </div>
-            
-           
-        
-    </section>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="assets/js/media-data.js"></script>
+  <script src="assets/js/media-pages.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

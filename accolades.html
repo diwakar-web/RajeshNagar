@@ -1,227 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <title>RKN- Accolades</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accolades — Rajesh Kumar Nagar | LIC of India</title>
+  <link rel="icon" type="image/webp" href="assets/images/brand/favicon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Arizonia&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/f7d7639bf7.js" crossorigin="anonymous"></script>
-
-<style>
-    .writing{
-        margin:35px;
-        border:3px double black;
-        border-radius: 20px;
-        padding:8px
-    }
-    .writing h1{
-        font-size: 30px;
-    }
-    .writing p{
-        font-size: 20px;
-    }
-
-    .div1{
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-around;
-        
-        
-    }
-
-    .div1 img{
-        width: 250px;
-        height: 350px;
-        border-radius: 20px;
-        border:5px double black;
-        margin:10px
-    }
-    .div1 img:hover{
-        border:5px solid rgb(0,0,0);
-        border-radius: 20px;
-
-    }
-    .div1{
-        margin:35px;
-        margin-top: 0px;
-        border:4px solid black;
-        border-radius: 20px;
-        padding:15px;
-        background-color: white;
-        position: relative;
-        top:15px;
-    }
-
-    @media (max-width: 1440px) {
-            .nav-bar li a {
-                font-size: 0.875rem; /* Smaller font size for smaller screens */
-            }
-            .writing h1 {
-                font-size: 1.5rem; /* Smaller font size for smaller screens */
-            }
-            .writing p {
-                font-size: 1rem; /* Smaller font size for smaller screens */
-            }
-            .div1 img {
-                width: 100%;
-                max-width: 250px;
-            }
-            .div1{
-                height: 90%;
-                overflow: auto;
-            }
-            #sec{
-                height: 50%;
-                overflow: auto;
-                margin-top: 0px;
-            }
-        }
-
-        @media (max-width: 786px) {
-            #sec{
-                height: 35%;
-                overflow: auto;
-                margin-top: 0px;
-            }
-
-            .div1{
-                height: 95%;
-                overflow: auto;
-            }
-        }
-
-        
-
-</style>
-
 <body>
-    <section>
-        <header>
-            <nav>
-                <ul class='nav-bar'>
-                    <li class='logo'><a href='index.html'><img src="divu.png"/></a></li>
-                    <input type='checkbox' id='check' />
-                    <span class="menu">
-                        <li><a href="index.html" target="_self">Home</a></li>
-                        <li><a href="gallery.html" target="_self"> Gallery</a></li>
-                        <li><a href="activity.html" target="_self">Activities</a></li>
-                        <li><a href="accolades.html" target="_self">Accolades</a></li>
-                        <li><a href="writing.html" target="_self">Writings</a></li>
-                        <li><a href="cpc.html" target="_self" style="font-family: Tiro Devanagari Hindi;">चाय पर चर्चा</a></li>
-                        <li><a href="kc.html" target="_self">Knowledge Center</a></li>
+  <div class="top-ribbon">
+    <div class="container">
+      <div class="top-ribbon-left">
+        <span class="lic-pill">LIC of India</span>
+        <span>Manager (Sales) &bull; Srinagar Division &bull; Jammu, J&amp;K</span>
+      </div>
+      <div class="top-ribbon-right">
+        <a href="mailto:rk.naagar@gmail.com">rk.naagar@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rajesh-kumar-nagar-5b97b717" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
 
-                        <label for="check" class="close-menu"><i class="fa-solid fa-xmark"></i></label>
-                    </span>
-                    <label for="check" class="open-menu"><i class="fa-solid fa-bars"></i></label>
-                </ul>
-            </nav>
-            </header>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/brand/rkn-emblem.webp" alt="RKN Emblem" />
+        <span class="brand-text">
+          <span class="brand-name">Rajesh Kumar Nagar</span>
+          <span class="brand-sub">LIC of India &bull; Leadership Portfolio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <button class="nav-close" id="navClose" type="button" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="activity.html">Activities</a></li>
+        <li><a href="accolades.html" class="active">Accolades</a></li>
+        <li><a href="writing.html">Writings</a></li>
+        <li><a href="cpc.html" class="hindi">चाय पर चर्चा</a></li>
+        <li><a href="kc.html">Knowledge Center</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
 
-        <div class="writing">
-            <h1><i class="fa-solid fa-trophy"></i><b> Our Achievements</b></h1>
-            <p>
-                In our "Accolades" section, you'll find a showcase of all the benchmarks our branch has set under my leadership and the hard work of our dedicated employees. These achievements highlight our commitment to excellence, innovation, and outstanding performance.
-                Explore our accolades to see the tangible results of our teamwork and dedication, and join us in celebrating the achievements that define our branch’s success.
-            </p>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Accolades</span></div>
+        <h1>Accolades &amp; National Benchmarks</h1>
+        <p>Every branch led stood Number 1 in India in one segment or another. Explore the corporate benchmarks, certificates, and recognitions earned through teamwork and dedication.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="media-toolbar">
+          <span class="media-count" id="mediaCount">Loading accolades...</span>
+          <a href="index.html#experience" class="btn btn-outline-navy" style="padding: 8px 16px; font-size: 0.85rem;">View Career Timeline</a>
         </div>
 
-        <div class="div1" id="sec">
-            <img src="a44.jpg" alt="">
-            <img src="a26.jpg" alt="">
-            <img src="a39.jpg" alt="">
-            <img src="a41.jpg" alt="">
-            <img src="a38.jpg" alt="">
-        </div>
-        
-        
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="a6.jpg" alt="">
-            <img src="a7.jpg" alt="">
-            <img src="a8.jpg" alt="">
-            <img src="a9.jpg" alt="">
-            <img src="a10.jpg" alt="">
-            <img src="a11.jpg" alt="">
-            <img src="a12.jpg" alt="">
-            <img src="a13.jpg" alt="">
-            <img src="a14.jpg" alt="">
-            <img src="a15.jpg" alt="">
-            </div>
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="a27.jpg" alt="">
-            <img src="a28.jpg" alt="">
-            <img src="a18.jpg" alt="">
-            <img src="a19.jpg" alt="">
-            <img src="a20.jpg" alt="">
-            <img src="a33.jpg" alt="">
-            <img src="a22.jpg" alt="">
-            <img src="a23.jpg" alt="">
-            <img src="a24.jpg" alt="">
-            <img src="a25.jpg" alt="">
-            </div>
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="a2.jpg" alt="">
-            <img src="a16.jpg" alt="">
-            <img src="a17.jpg" alt="">
-            <img src="a29.jpg" alt="">
-            <img src="a30.jpg" alt="">
-            <img src="a31.jpg" alt="">
-            <img src="a32.jpg" alt="">
-            <img src="a21.jpg" alt="">
-            <img src="a34.jpg" alt="">
-            <img src="a35.jpg" alt="">
-            </div>
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="a36.jpg" alt="">
-            <img src="a37.jpg" alt="">
-            <img src="a5.jpg" alt="">
-            <img src="a3.jpg" alt="">
-            <img src="a40.jpg" alt="">
-            <img src="a4.jpg" alt="">
-            <img src="a42.jpg" alt="">
-            <img src="a43.jpg" alt="">
-            <img src="a1.jpg" alt="">
-            <img src="a45.jpg" alt="">
-            </div>
-           
-        
-    </section>
-    <section>
-        <div class="div1">
-            <img src="a46.jpg" alt="">
-            <img src="a47.jpg" alt="">
-            <img src="a48.jpg" alt="">
-            <img src="a49.jpg" alt="">
-            <img src="a50.jpg" alt="">
-            <img src="a51.jpg" alt="">
-            <img src="a52.jpg" alt="">
-            <img src="a53.jpg" alt="">
+        <div id="mediaGrid" class="media-grid media-grid-portrait" data-category="accolades" data-label="Accolade" data-batch="20"></div>
 
-            <img src="More-Coming-Soon.png" alt="">
-            </div>
-        
+        <div class="media-actions">
+          <button id="loadMoreBtn" type="button" class="btn btn-navy">Load More</button>
+          <button id="showAllBtn" type="button" class="btn btn-outline-navy">Show All</button>
+        </div>
+      </div>
     </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox-btn lightbox-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
+    <button class="lightbox-btn lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous">&#8249;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+    <button class="lightbox-btn lightbox-next" id="lightboxNext" type="button" aria-label="Next">&#8250;</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2024&ndash;2026 Rajesh Kumar Nagar &bull; LIC of India Portfolio</span>
+        <span>Email: rk.naagar@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="assets/js/media-data.js"></script>
+  <script src="assets/js/media-pages.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

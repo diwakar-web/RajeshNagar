@@ -1,275 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <title>RKN- Knowledge Center</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowledge Center — Rajesh Kumar Nagar | LIC of India</title>
+  <link rel="icon" type="image/webp" href="assets/images/brand/favicon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Arizonia&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/f7d7639bf7.js" crossorigin="anonymous"></script>
-
-<style>
-    .writing{
-        margin:35px;
-        border:3px double black;
-        border-radius: 20px;
-        padding:8px
-    }
-    .writing h1{
-        font-size: 30px;
-    }
-    .writing p{
-        font-size: 20px;
-    }
-
-    .writing p a{
-        color: blue;
-    }
-
-    .div1{
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-around;
-        position: relative;
-        top:30px
-        
-    }
-
-    .div1 button{
-        width: 250px;
-        height: 150px;
-        border-radius: 20px;
-        border:5px double black;
-        margin:10px;
-        font-size: 35px;
-        transition: 0.8s;
-
-    }
-    .div1 button:hover{
-        border:5px solid rgb(0,0,0);
-        border-radius: 20px;
-        cursor: pointer;
-
-    }
-    .div1{
-        margin:35px;
-        margin-top: 0px;
-        border:4px solid black;
-        border-radius: 20px;
-        padding:15px;
-        background-color: white;
-        position: relative;
-        top:55px;
-    }
-
-    .btn1,.btn2,.btn3,.btn4,.btn5{
-  color: #000000;
-}
-
-
-.btn1:hover{
-  background-color: #3498db;
-}
-.btn2:hover{
-  background-color: #ed5e5e;
-}
-.btn3:hover{
-  background-color: #5ecd60;
-}
-.btn4:hover{
-  background-color: #ecf975;
-}
-.btn5:hover{
-  background-color: #f5a43b;
-}
-
-.btn1:active{
-  background-color: #3498db;
-}
-.btn2:active{
-  background-color: #ed5e5e;
-}
-.btn3:active{
-  background-color: #5ecd60;
-}
-.btn4:active{
-  background-color: #ecf975;
-}
-.btn5:active{
-  background-color: #f5a43b;
-}
-.btn::before{
-  content: "";
-  position: absolute;
-  left: 0;
-  width: 100%;
-  height: 0%;
-  z-index: -1;
-  transition: 0.1s;
-}
-
- /* Responsive styles */
- @media (max-width: 1200px) {
-    
-    .writing h1 {
-        font-size: 26px;
-    }
-
-    .writing p {
-        font-size: 18px;
-    }
-    .div1 button {
-       font-size: 1.05em;
-
-    }
-
-   
-}
-
-
-
-
-@media (max-width: 992px) {
-    .div1 button {
-        width: 200px;
-        height: 160px;
-
-    }
-
-
-    .writing h1 {
-        font-size: 22px;
-    }
-
-    .writing p {
-        font-size: 16px;
-    }
-}
-
-@media (max-width: 768px) {
-    .div1 button {
-        width: 150px;
-        height: 120px;
-    }
-
-
-    .writing h1 {
-        font-size: 20px;
-    }
-
-    .writing p {
-        font-size: 14px;
-    }
-
-    .div1 {
-        margin: 20px;
-        padding: 10px;
-    }
-}
-
-@media (max-width: 600px) {
-    .div1 button {
-        width: 120px;
-        height: 100px;
-    }
-
-    
-
-    .writing h1 {
-        font-size: 18px;
-    }
-
-    .writing p {
-        font-size: 12px;
-    }
-
-    .div1 {
-        margin: 15px;
-        padding: 8px;
-    }
-}
-
-@media (max-width: 475px) {
-    .div1{
-
-        height: 650px;
-        overflow: auto;
-
-    }
-
-    
-}
-
-@media (max-width: 1025px) {
-    .div1{
-
-        height: 35%;
-        overflow: auto;
-
-    }
-
-    
-}
-
-
-   
-
-</style>
-
 <body>
-    <section>
-        <header>
-            <nav>
-                <ul class='nav-bar'>
-                    <li class='logo'><a href='index.html'><img src="divu.png"/></a></li>
-                    <input type='checkbox' id='check' />
-                    <span class="menu">
-                        <li><a href="index.html" target="_self">Home</a></li>
-                        <li><a href="gallery.html" target="_self"> Gallery</a></li>
-                        <li><a href="activity.html" target="_self">Activities</a></li>
-                        <li><a href="accolades.html" target="_self">Accolades</a></li>
-                        <li><a href="writing.html" target="_self">Writings</a></li>
-                        <li><a href="cpc.html" target="_self" style="font-family: Tiro Devanagari Hindi;">चाय पर चर्चा</a></li>
-                        <li><a href="kc.html" target="_self">Knowledge Center</a></li>
+  <div class="top-ribbon">
+    <div class="container">
+      <div class="top-ribbon-left">
+        <span class="lic-pill">LIC of India</span>
+        <span>Manager (Sales) &bull; Srinagar Division &bull; Jammu, J&amp;K</span>
+      </div>
+      <div class="top-ribbon-right">
+        <a href="mailto:rk.naagar@gmail.com">rk.naagar@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rajesh-kumar-nagar-5b97b717" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
 
-                        <label for="check" class="close-menu"><i class="fa-solid fa-xmark"></i></label>
-                    </span>
-                    <label for="check" class="open-menu"><i class="fa-solid fa-bars"></i></label>
-                </ul>
-            </nav>
-            </header>
-        <div class="writing">
-            <h1> <i class="fa-solid fa-book"></i> Knowledge Centre
-            </h1>
-            <p>Welcome to the Knowledge Centre! Here, you will find a comprehensive collection of information related to my job, LIC's plans, and various insurance topics. This section is designed to provide valuable insights and knowledge to help you understand the intricacies of the insurance industry and LIC’s offerings.
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/brand/rkn-emblem.webp" alt="RKN Emblem" />
+        <span class="brand-text">
+          <span class="brand-name">Rajesh Kumar Nagar</span>
+          <span class="brand-sub">LIC of India &bull; Leadership Portfolio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <button class="nav-close" id="navClose" type="button" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="activity.html">Activities</a></li>
+        <li><a href="accolades.html">Accolades</a></li>
+        <li><a href="writing.html">Writings</a></li>
+        <li><a href="cpc.html" class="hindi">चाय पर चर्चा</a></li>
+        <li><a href="kc.html" class="active">Knowledge Center</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
 
-                Explore and discover a wealth of information to stay informed and make better decisions.
-
-
-            </p>   
-            <p> <u><b>Note:</b></u>Please note that some information might be incomplete due to technical errors. If you need further clarification, feel free to visit the Contact section and reach out to us for more details. <b><a href="contact.html">Click Here</a></b> for Contact.</p>
-                
-        </div>
-
-        <div class="div1">
-            <a href="policy.html"><button class="btn1"> Policies/Plans</button></a>
-            <a href="why.html"><button class="btn2">Why LIC?</button></a>
-            <a href="gyan.html" style="font-family: Tiro Devanagari Hindi , sans-serif;"><button class="btn4">"ज्ञान की बात"</button></a>
-            <a href="benifit.html"><button class="btn3">Benifits!</button></a>
-            <a href="news.html"><button class="btn5">News</button></a>
-
-        </div>
-        
-    
-        
-        
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Knowledge Center</span></div>
+        <h1>LIC Knowledge Center</h1>
+        <p>Comprehensive resources on LIC policies &amp; plans, key advantages, insurance insights, policyholder benefits, and LIC updates. Need personal guidance? <a href="contact.html" style="color: var(--lic-gold-bright); text-decoration: underline;">Contact us</a>.</p>
+      </div>
     </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="cards-grid">
+          <a href="policy.html" class="nav-card">
+            <div>
+              <div class="nav-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <h3>Policies &amp; Plans</h3>
+              <p>35 detailed visual brochures introducing LIC's life, health, pension, and savings plans.</p>
+            </div>
+            <span class="nav-card-link">Explore Policies &rarr;</span>
+          </a>
+
+          <a href="why.html" class="nav-card">
+            <div>
+              <div class="nav-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Why LIC?</h3>
+              <p>10 pillars of trust: Sovereign backing, claim settlement ratio, financial strength, and reach.</p>
+            </div>
+            <span class="nav-card-link">Read Why LIC &rarr;</span>
+          </a>
+
+          <a href="gyan.html" class="nav-card">
+            <div>
+              <div class="nav-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              </div>
+              <h3 class="hindi">ज्ञान की बात</h3>
+              <p>27 essential infographics on insurance planning, financial security, and data-driven facts.</p>
+            </div>
+            <span class="nav-card-link">View Insights &rarr;</span>
+          </a>
+
+          <a href="benifit.html" class="nav-card">
+            <div>
+              <div class="nav-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <h3>Policyholder Benefits</h3>
+              <p>16 visual highlights explaining long-term security, tax advantages, and peace of mind.</p>
+            </div>
+            <span class="nav-card-link">View Benefits &rarr;</span>
+          </a>
+
+          <a href="news.html" class="nav-card">
+            <div>
+              <div class="nav-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/></svg>
+              </div>
+              <h3>LIC News &amp; Updates</h3>
+              <p>Major announcements, milestones, and significant developments from LIC of India.</p>
+            </div>
+            <span class="nav-card-link">Read News &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2024&ndash;2026 Rajesh Kumar Nagar &bull; LIC of India Portfolio</span>
+        <span>Email: rk.naagar@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

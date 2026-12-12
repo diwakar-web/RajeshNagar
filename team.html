@@ -1,69 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TEAM</title>
-    <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team &amp; Credits — Rajesh Kumar Nagar</title>
+  <link rel="icon" type="image/webp" href="assets/images/brand/favicon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Arizonia&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/f7d7639bf7.js" crossorigin="anonymous"></script>
-
-<style>
-
-    h2{
-        text-align: center;
-        position: relative;
-        top:200px
-
-
-    }
-
-    @media (max-width: 602px) {
-
-        h2{font-size:100%;}
-    }
-
-
-
-</style>
 <body>
-    <section>
-        <header>
-            <nav>
-                <ul class='nav-bar'>
-                    <li class='logo'><a href='index.html'><img src="divu.png"/></a></li>
-                    <input type='checkbox' id='check' />
-                    <span class="menu">
-                        <li><a href="index.html" target="_self">Home</a></li>
-                        <li><a href="gallery.html" target="_self"> Gallery</a></li>
-                        <li><a href="activity.html" target="_self">Activities</a></li>
-                        <li><a href="accolades.html" target="_self">Accolades</a></li>
-                        <li><a href="writing.html" target="_self">Writings</a></li>
-                        <li><a href="cpc.html" target="_self" style="font-family: Tiro Devanagari Hindi;">चाय पर चर्चा</a></li>
-                        <li><a href="kc.html" target="_self">Knowledge Center</a></li>
+  <div class="top-ribbon">
+    <div class="container">
+      <div class="top-ribbon-left">
+        <span class="lic-pill">LIC of India</span>
+        <span>Manager (Sales) &bull; Srinagar Division &bull; Jammu, J&amp;K</span>
+      </div>
+      <div class="top-ribbon-right">
+        <a href="mailto:rk.naagar@gmail.com">rk.naagar@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rajesh-kumar-nagar-5b97b717" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
 
-                        <label for="check" class="close-menu"><i class="fa-solid fa-xmark"></i></label>
-                    </span>
-                    <label for="check" class="open-menu"><i class="fa-solid fa-bars"></i></label>
-                </ul>
-            </nav>
-            </header>
-        
-        <h2>Background - Freepik.com</h2>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/brand/rkn-emblem.webp" alt="RKN Emblem" />
+        <span class="brand-text">
+          <span class="brand-name">Rajesh Kumar Nagar</span>
+          <span class="brand-sub">LIC of India &bull; Leadership Portfolio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <button class="nav-close" id="navClose" type="button" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="activity.html">Activities</a></li>
+        <li><a href="accolades.html">Accolades</a></li>
+        <li><a href="writing.html">Writings</a></li>
+        <li><a href="cpc.html" class="hindi">चाय पर चर्चा</a></li>
+        <li><a href="kc.html">Knowledge Center</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
 
-            <h2>Data Provider - Rajesh K Nagar</h2>
-            <h2>Frontend Developer - Diwakar Nagar</h2>
-            <h2>Picture Editor/ Logo Designer - Vibhakar Nagar</h2>
-            <h2>Information Source - www.google.com / LIC Of INDIA</h2>
-        
-        
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Team &amp; Credits</span></div>
+        <h1>Team &amp; Credits</h1>
+        <p>Acknowledgments for the content, design, and curation behind this portfolio.</p>
+      </div>
     </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3>Data &amp; Content Provider</h3>
+            <p>Rajesh Kumar Nagar</p>
+          </div>
+          <div class="pillar-card">
+            <h3>Frontend Developer</h3>
+            <p>Diwakar Nagar</p>
+          </div>
+          <div class="pillar-card">
+            <h3>Picture Editor &amp; Logo Designer</h3>
+            <p>Vibhakar Nagar</p>
+          </div>
+          <div class="pillar-card">
+            <h3>Information Source</h3>
+            <p>Life Insurance Corporation of India (LIC of India)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2024&ndash;2026 Rajesh Kumar Nagar &bull; LIC of India Portfolio</span>
+        <a href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

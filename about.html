@@ -1,92 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <title>ABOUT</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Rajesh Kumar Nagar | LIC of India</title>
+  <link rel="icon" type="image/webp" href="assets/images/brand/favicon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Arizonia&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/f7d7639bf7.js" crossorigin="anonymous"></script>
-
-<style>
-    .int{
-        width: 1000px;
-        display: flex;
-        flex-direction: column;
-        position:relative;
-        left: 250px;
-        top:-15px;
-        border:5px double black;
-        border-radius: 60px;
-        padding: 5px;
-        margin-top: 20px;
-    }
-    .int p{
-        position: relative;
-        top:-30px;
-        font-size: 20px;
-    }
-    .int h1{
-        font-size: 30px;
-        margin-bottom: 30px;
-        margin-top: 30px;
-    }
-
-    @media (max-width: 1400px) {
-        .int{
-            height: 75%;
-            width: 80%;
-            position: relative;
-            left:40px;
-            overflow: auto;
-        }
-    }
-
-</style>
 <body>
-    <section>
-        <header>
-            <nav>
-                <ul class='nav-bar'>
-                    <li class='logo'><a href='index.html'><img src="divu.png"/></a></li>
-                    <input type='checkbox' id='check' />
-                    <span class="menu">
-                        <li><a href="index.html" target="_self">Home</a></li>
-                        <li><a href="gallery.html" target="_self"> Gallery</a></li>
-                        <li><a href="activity.html" target="_self">Activities</a></li>
-                        <li><a href="accolades.html" target="_self">Accolades</a></li>
-                        <li><a href="writing.html" target="_self">Writings</a></li>
-                        <li><a href="cpc.html" target="_self" style="font-family: Tiro Devanagari Hindi;">चाय पर चर्चा</a></li>
-                        <li><a href="kc.html" target="_self">Knowledge Center</a></li>
+  <div class="top-ribbon">
+    <div class="container">
+      <div class="top-ribbon-left">
+        <span class="lic-pill">LIC of India</span>
+        <span>Manager (Sales) &bull; Srinagar Division &bull; Jammu, J&amp;K</span>
+      </div>
+      <div class="top-ribbon-right">
+        <a href="mailto:rk.naagar@gmail.com">rk.naagar@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rajesh-kumar-nagar-5b97b717" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
 
-                        <label for="check" class="close-menu"><i class="fa-solid fa-xmark"></i></label>
-                    </span>
-                    <label for="check" class="open-menu"><i class="fa-solid fa-bars"></i></label>
-                </ul>
-            </nav>
-            </header>
-        <div class="int" >
-        <h1>Hello,</h1>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/brand/rkn-emblem.webp" alt="RKN Emblem" />
+        <span class="brand-text">
+          <span class="brand-name">Rajesh Kumar Nagar</span>
+          <span class="brand-sub">LIC of India &bull; Leadership Portfolio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <button class="nav-close" id="navClose" type="button" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="activity.html">Activities</a></li>
+        <li><a href="accolades.html">Accolades</a></li>
+        <li><a href="writing.html">Writings</a></li>
+        <li><a href="cpc.html" class="hindi">चाय पर चर्चा</a></li>
+        <li><a href="kc.html">Knowledge Center</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
 
-        <p>I’m Rajesh Kumar Nagar, the Branch Manager of BO-2, Jammu, LIC of INDIA. With over  years of experience in the insurance industry, I have developed a deep passion for leadership, customer service, and excellence in all that I do.</p>
-
-        <p>Throughout my career at LIC of INDIA, I have had the privilege of leading a dedicated team of professionals who share my commitment to delivering exceptional service to our clients. Our collective efforts have been recognized through numerous awards and accolades, reflecting our success in achieving outstanding results and exceeding performance targets.</p>
-            
-        <p>I am honored to have received these awards, which highlight my accomplishments in areas such as sales growth, customer satisfaction, and operational efficiency. These recognitions serve as a testament to the hard work and dedication of my team and the trust our clients place in us.</p>
-            
-        <p>I feel incredibly fortunate to hold the position of Branch Manager, where I have the opportunity to make a positive impact every day. My role allows me to foster a collaborative and supportive work environment, encourage professional development among my team members, and implement innovative strategies to meet the evolving needs of our clients.</p>
-            
-        <p>My journey with LIC has been filled with personal and professional growth, continuous learning, and the joy of serving our clients to the best of my abilities. I am committed to maintaining the highest standards of integrity and excellence in everything we do.</p>
-        <p>Thank you for visiting my site. I am excited to share my experiences and insights with you and look forward to connecting with you!</p>
-        </div>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>About</span></div>
+        <h1>About Rajesh Kumar Nagar</h1>
+        <p>25+ Years of Service, Branch Leadership &amp; Nation-Wide Benchmarks at LIC of India</p>
+      </div>
     </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="content-card prose">
+          <p>
+            <strong>Hello!</strong> I am <strong>Rajesh Kumar Nagar</strong>, currently serving as <strong>Manager (Sales) at LIC of India, Srinagar Division</strong>, with a vast experience of over <strong>25 years</strong> in the Life Insurance Corporation of India.
+          </p>
+          <p>
+            Over the last 7+ years as Branch Incharge across Jammu-3, Jammu-1, and Jammu-2 Branches, I have had the privilege of leading dedicated teams of officers, staff, development officers, and agents. I am deeply honored to submit that <strong>every branch under my leadership stood Number 1 in India</strong> in one segment or another.
+          </p>
+          <p>
+            Throughout my career&mdash;spanning core branch operations in Pathankot, Claims and Information Technology departments at Amritsar Divisional Office, Sales Specialization and Rajbhasha Adhikari responsibilities in Jammu &amp; Kashmir, and multiple Branch Manager tenures&mdash;I have maintained a singular focus: empowering field teams, honoring policyholders' trust, and nurturing a culture of integrity and excellence.
+          </p>
+          <p>
+            Whether through Saturday and Sunday morning <em>Chai Par Charcha</em> home visits to recognize achievers, guiding agents to corporate milestones, or penning poetry in Hindi, my journey with LIC of India has been one of continuous learning and joyful service.
+          </p>
+          <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="index.html#experience" class="btn btn-navy">View Full Career Timeline</a>
+            <a href="accolades.html" class="btn btn-outline-navy">See Accolades</a>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3>#1 All-India Benchmarks</h3>
+            <p>Every branch led over the past 7+ years (Jammu-3, Jammu-1, Jammu-2) achieved #1 standing in India across key performance segments.</p>
+          </div>
+          <div class="pillar-card">
+            <h3>People-First Leadership</h3>
+            <p>Personally recognizing field-force achievers through initiatives like &ldquo;चाय पर चर्चा&rdquo; and collaborative coaching.</p>
+          </div>
+          <div class="pillar-card">
+            <h3>25+ Years Multi-Domain Expertise</h3>
+            <p>Hands-on mastery across Sales Management, Branch Operations, IT Systems, Claims Settlement, and Official Language (Rajbhasha).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/brand/rkn-emblem.webp" alt="RKN Logo" />
+            <h3>Rajesh Kumar Nagar</h3>
+          </div>
+          <p class="footer-desc">Manager (Sales) at LIC of India, Srinagar Division.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home &amp; Experience</a></li>
+            <li><a href="accolades.html">Accolades</a></li>
+            <li><a href="activity.html">Activities</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">More</h4>
+          <ul class="footer-links">
+            <li><a href="kc.html">Knowledge Center</a></li>
+            <li><a href="writing.html">Writings</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="team.html">Credits &amp; Team</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024&ndash;2026 Rajesh Kumar Nagar</span>
+        <span>Email: rk.naagar@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
