@@ -234,9 +234,9 @@ a {
 .nav-links a {
   display: inline-flex;
   align-items: center;
-  padding: 8px 13px;
+  padding: 7px 11px;
   border-radius: var(--radius-full);
-  font-size: 0.875rem;
+  font-size: 0.825rem;
   font-weight: 600;
   color: var(--text-main);
   transition: all var(--transition);
@@ -1007,6 +1007,12 @@ main {
   background: #F8FAFC;
 }
 
+.media-grid.media-grid-contain .media-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #F8FAFC;
+}
+
 .media-card:hover img {
   transform: scale(1.03);
 }
@@ -1293,7 +1299,7 @@ main {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   body {
     background-attachment: scroll;
   }

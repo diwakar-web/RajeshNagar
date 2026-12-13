@@ -1,5 +1,7 @@
 window.RKN_MEDIA = {
   "accolades": [
+    "a54.webp",
+    "a55.webp",
     "a44.webp",
     "a26.webp",
     "a39.webp",
@@ -526,5 +528,21 @@ window.RKN_MEDIA = {
     "n4.webp",
     "n5.webp",
     "n6.webp"
+  ],
+  "speaking": [
+    "s1.webp",
+    "s2.webp",
+    "s3.webp",
+    "s4.webp",
+    "s5.webp",
+    "s6.webp",
+    "s7.webp",
+    "s8.webp",
+    "s9.webp",
+    "s10.webp",
+    "s11.webp",
+    "s12.webp",
+    "s13.webp",
+    "s14.webp"
   ]
 };

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speaking &amp; Inspiration — Rajesh Kumar Nagar | LIC of India</title>
+  <link rel="icon" type="image/webp" href="assets/images/brand/favicon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="container">
+      <div class="top-ribbon-left">
+        <span class="lic-pill">LIC of India</span>
+        <span>Manager (Sales) &bull; Srinagar Division &bull; F.I.I.I.</span>
+      </div>
+      <div class="top-ribbon-right">
+        <a href="mailto:rk.naagar@gmail.com">rk.naagar@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rajesh-kumar-nagar-5b97b717" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/brand/rkn-emblem.webp" alt="RKN Emblem" />
+        <span class="brand-text">
+          <span class="brand-name">Rajesh Kumar Nagar</span>
+          <span class="brand-sub">LIC of India &bull; F.I.I.I.</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <button class="nav-close" id="navClose" type="button" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="activity.html">Activities</a></li>
+        <li><a href="accolades.html">Accolades</a></li>
+        <li><a href="speaking.html" class="active">Speaking &amp; Inspiration</a></li>
+        <li><a href="writing.html">Writings</a></li>
+        <li><a href="cpc.html" class="hindi">चाय पर चर्चा</a></li>
+        <li><a href="kc.html">Knowledge Center</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Speaking &amp; Inspiration</span></div>
+        <h1>Speaking &amp; Inspiration</h1>
+        <p>Keynote addresses, leadership sessions, and motivational moments inspiring LIC sales teams and field-force leaders across conferences and divisions.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="quote-banner">
+          <blockquote>&ldquo;Leading with Purpose, Serving with Passion.&rdquo;</blockquote>
+          <cite>&mdash; North Zone Manager (Sales) Conference &bull; LIC of India</cite>
+        </div>
+
+        <div class="media-toolbar">
+          <span class="media-count" id="mediaCount">Loading moments...</span>
+          <a href="index.html#sections" class="btn btn-outline-navy" style="padding: 8px 16px; font-size: 0.85rem;">&larr; All Sections</a>
+        </div>
+
+        <div id="mediaGrid" class="media-grid media-grid-contain" data-category="speaking" data-label="Speaking &amp; Inspiration" data-batch="24"></div>
+
+        <div class="media-actions">
+          <button id="loadMoreBtn" type="button" class="btn btn-navy">Load More</button>
+          <button id="showAllBtn" type="button" class="btn btn-outline-navy">Show All</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox-btn lightbox-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
+    <button class="lightbox-btn lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous">&#8249;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+    <button class="lightbox-btn lightbox-next" id="lightboxNext" type="button" aria-label="Next">&#8250;</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2024&ndash;2026 Rajesh Kumar Nagar &bull; LIC of India Portfolio</span>
+        <span>Email: rk.naagar@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="assets/js/media-data.js"></script>
+  <script src="assets/js/media-pages.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
